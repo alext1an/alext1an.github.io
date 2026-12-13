@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chenghao Tian — AI Engineer</title>
+<meta name="description" content="Toronto-based AI engineer working on agent evaluation, routing and on-device inference.">
+<link rel="icon" href="public/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="public/fonts/fonts.css">
+<link rel="stylesheet" href="public/site.css">
+</head>
+<body>
+<header id="top">
+  <div class="light" aria-hidden="true"></div>
+  <nav aria-label="Main">
+    <a class="brand" href="#top" aria-label="Chenghao Tian"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="currentColor">
+  <circle cx="5" cy="5" r="0.34"/>
+  <circle cx="5" cy="16.25" r="0.45"/>
+  <circle cx="5" cy="27.5" r="0.62"/>
+  <circle cx="5" cy="38.75" r="0.90"/>
+  <circle cx="5" cy="50" r="2.76"/>
+  <circle cx="5" cy="61.25" r="0.90"/>
+  <circle cx="5" cy="72.5" r="0.62"/>
+  <circle cx="5" cy="83.75" r="0.45"/>
+  <circle cx="5" cy="95" r="0.34"/>
+  <circle cx="16.25" cy="5" r="0.45"/>
+  <circle cx="16.25" cy="16.25" r="0.67"/>
+  <circle cx="16.25" cy="27.5" r="1.01"/>
+  <circle cx="16.25" cy="38.75" r="1.52"/>
+  <circle cx="16.25" cy="50" r="4.05"/>
+  <circle cx="16.25" cy="61.25" r="1.52"/>
+  <circle cx="16.25" cy="72.5" r="1.01"/>
+  <circle cx="16.25" cy="83.75" r="0.67"/>
+  <circle cx="16.25" cy="95" r="0.45"/>
+  <circle cx="27.5" cy="5" r="0.62"/>
+  <circle cx="27.5" cy="16.25" r="1.01"/>
+  <circle cx="27.5" cy="27.5" r="1.29"/>
+  <circle cx="27.5" cy="38.75" r="3.04"/>
+  <circle cx="27.5" cy="50" r="4.72"/>
+  <circle cx="27.5" cy="61.25" r="3.04"/>
+  <circle cx="27.5" cy="72.5" r="1.29"/>
+  <circle cx="27.5" cy="83.75" r="1.01"/>
+  <circle cx="27.5" cy="95" r="0.62"/>
+  <circle cx="38.75" cy="5" r="0.90"/>
+  <circle cx="38.75" cy="16.25" r="1.52"/>
+  <circle cx="38.75" cy="27.5" r="3.04"/>
+  <circle cx="38.75" cy="38.75" r="4.39"/>
+  <circle cx="38.75" cy="50" r="5.01"/>
+  <circle cx="38.75" cy="61.25" r="4.39"/>
+  <circle cx="38.75" cy="72.5" r="3.04"/>
+  <circle cx="38.75" cy="83.75" r="1.52"/>
+  <circle cx="38.75" cy="95" r="0.90"/>
+  <circle cx="50" cy="5" r="2.76"/>
+  <circle cx="50" cy="16.25" r="4.05"/>
+  <circle cx="50" cy="27.5" r="4.72"/>
+  <circle cx="50" cy="38.75" r="5.01"/>
+  <circle cx="50" cy="50" r="5.29"/>
+  <circle cx="50" cy="61.25" r="5.01"/>
+  <circle cx="50" cy="72.5" r="4.72"/>
+  <circle cx="50" cy="83.75" r="4.05"/>
+  <circle cx="50" cy="95" r="2.76"/>
+  <circle cx="61.25" cy="5" r="0.90"/>
+  <circle cx="61.25" cy="16.25" r="1.52"/>
+  <circle cx="61.25" cy="27.5" r="3.04"/>
+  <circle cx="61.25" cy="38.75" r="4.39"/>
+  <circle cx="61.25" cy="50" r="5.01"/>
+  <circle cx="61.25" cy="61.25" r="4.39"/>
+  <circle cx="61.25" cy="72.5" r="3.04"/>
+  <circle cx="61.25" cy="83.75" r="1.52"/>
+  <circle cx="61.25" cy="95" r="0.90"/>
+  <circle cx="72.5" cy="5" r="0.62"/>
+  <circle cx="72.5" cy="16.25" r="1.01"/>
+  <circle cx="72.5" cy="27.5" r="1.29"/>
+  <circle cx="72.5" cy="38.75" r="3.04"/>
+  <circle cx="72.5" cy="50" r="4.72"/>
+  <circle cx="72.5" cy="61.25" r="3.04"/>
+  <circle cx="72.5" cy="72.5" r="1.29"/>
+  <circle cx="72.5" cy="83.75" r="1.01"/>
+  <circle cx="72.5" cy="95" r="0.62"/>
+  <circle cx="83.75" cy="5" r="0.45"/>
+  <circle cx="83.75" cy="16.25" r="0.67"/>
+  <circle cx="83.75" cy="27.5" r="1.01"/>
+  <circle cx="83.75" cy="38.75" r="1.52"/>
+  <circle cx="83.75" cy="50" r="4.05"/>
+  <circle cx="83.75" cy="61.25" r="1.52"/>
+  <circle cx="83.75" cy="72.5" r="1.01"/>
+  <circle cx="83.75" cy="83.75" r="0.67"/>
+  <circle cx="83.75" cy="95" r="0.45"/>
+  <circle cx="95" cy="5" r="0.34"/>
+  <circle cx="95" cy="16.25" r="0.45"/>
+  <circle cx="95" cy="27.5" r="0.62"/>
+  <circle cx="95" cy="38.75" r="0.90"/>
+  <circle cx="95" cy="50" r="2.76"/>
+  <circle cx="95" cy="61.25" r="0.90"/>
+  <circle cx="95" cy="72.5" r="0.62"/>
+  <circle cx="95" cy="83.75" r="0.45"/>
+  <circle cx="95" cy="95" r="0.34"/>
+</svg></a>
+    <div class="links">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="public/resume.pdf">Resume <span class="arrow" aria-hidden="true"></span></a>
+    </div>
+  </nav>
+  <div class="intro">
+    <h1>Hi, I’m <i>Chenghao Tian.</i><br>I build AI systems.</h1>
+    <a class="availability" href="mailto:c32tian@uwaterloo.ca">Open to full-time AI engineering roles <span class="arrow" aria-hidden="true"></span></a>
+  </div>
+  <dl class="profile">
+    <div><dt>Based in</dt><dd>Toronto, Canada</dd></div>
+    <div><dt>Education</dt><dd>University of Waterloo</dd></div>
+  </dl>
+  <div class="edge">
+    <a href="https://github.com/alext1an">GitHub <span class="arrow" aria-hidden="true"></span></a>
+    <button type="button" class="motion" aria-label="Pause animations"></button>
+    <a href="#work">Scroll to explore <span class="arrow" aria-hidden="true"></span></a>
+  </div>
+</header>
+<main>
+  <section id="work">
+    <h2>Selected Works</h2>
+    <details>
+      <summary><em>01</em><strong>MARS</strong><span>Multimodal LLM routing</span></summary>
+      <article>
+        <svg data-diagram="routing" viewBox="0 0 540 300" role="img" aria-label="A query enters the router. One of thirteen candidate models is selected." fill="none" stroke="currentColor" xmlns="http://www.w3.org/2000/svg">
+          <text x="7" y="154" >Query</text>
+          <path d="M80 148H194" />
+          <circle cx="80" cy="148" r="5" fill="currentColor"/>
+          <rect x="132" y="127" width="118" height="42" fill="currentColor"/>
+          <text x="155" y="154" class="inverse">Router</text>
+          <path d="M250 148C365 148 356 16 510 16" class="faint"/>
+          <circle cx="510" cy="16" r="3.5" fill="#969691" stroke="none"/>
+          <path d="M250 148C365 148 356 38 510 38" class="faint"/>
+          <circle cx="510" cy="38" r="3.5" fill="#969691" stroke="none"/>
+          <path d="M250 148C365 148 356 60 510 60" class="faint"/>
+          <circle cx="510" cy="60" r="3.5" fill="#969691" stroke="none"/>
+          <path d="M250 148C365 148 356 82 510 82" class="ink"/>
+          <circle cx="510" cy="82" r="3.5" fill="#969691" stroke="none"/>
+          <circle class="destination" cx="510" cy="82" r="7" fill="currentColor"/>
+          <path d="M250 148C365 148 356 104 510 104" class="faint"/>
+          <circle cx="510" cy="104" r="3.5" fill="#969691" stroke="none"/>
+          <path d="M250 148C365 148 356 126 510 126" class="faint"/>
+          <circle cx="510" cy="126" r="3.5" fill="#969691" stroke="none"/>
+          <path d="M250 148C365 148 356 148 510 148" class="faint"/>
+          <circle cx="510" cy="148" r="3.5" fill="#969691" stroke="none"/>
+          <path d="M250 148C365 148 356 170 510 170" class="faint"/>
+          <circle cx="510" cy="170" r="3.5" fill="#969691" stroke="none"/>
+          <path d="M250 148C365 148 356 192 510 192" class="faint"/>
+          <circle cx="510" cy="192" r="3.5" fill="#969691" stroke="none"/>
+          <path d="M250 148C365 148 356 214 510 214" class="faint"/>
+          <circle cx="510" cy="214" r="3.5" fill="#969691" stroke="none"/>
+          <path d="M250 148C365 148 356 236 510 236" class="faint"/>
+          <circle cx="510" cy="236" r="3.5" fill="#969691" stroke="none"/>
+          <path d="M250 148C365 148 356 258 510 258" class="faint"/>
+          <circle cx="510" cy="258" r="3.5" fill="#969691" stroke="none"/>
+          <path d="M250 148C365 148 356 280 510 280" class="faint"/>
+          <circle cx="510" cy="280" r="3.5" fill="#969691" stroke="none"/>
+          <circle class="particle" r="4" opacity="0" fill="currentColor"/>
+          <text x="14" y="279" >13 models / 6 providers</text>
+        </svg>
+        <div>
+          <strong class="metric">83.6%</strong>
+          Lower cost per query vs. GPT-4o
+          <p>I led the development of a gateway that routes requests across 13 models from six providers. A dual-head ModernBERT classifier estimates task type and complexity to rank candidate models.</p>
+          <p>On 60 questions from HumanEval, GSM8K and MMLU, average cost fell from $0.00234 to $0.00038 per query. Accuracy fell from 83.3% to 66.7%.</p>
+          <p class="stack">Go / Python / gRPC / ModernBERT</p>
+          <a href="https://github.com/marsLLM/MARS">View source <span class="arrow" aria-hidden="true"></span></a>
+        </div>
+      </article>
+    </details>
+    <details>
+      <summary><em>02</em><strong>iAgent</strong><span>Agent infrastructure &amp; evaluation</span></summary>
+      <article>
+        <svg data-diagram="trace" viewBox="0 0 540 300" role="img" aria-label="Planned evaluation trace with inspection, a tool call, human approval and an independent judge." fill="none" stroke="currentColor" xmlns="http://www.w3.org/2000/svg">
+          <text x="10" y="40" >Evaluation</text>
+          <path d="M150 35H520" class="guide"/>
+          <path d="M162 35H510" class="ink"/>
+          <circle cx="162" cy="35" r="5" fill="currentColor"/>
+          <circle cx="510" cy="35" r="3.5" fill="#969691" stroke="none"/>
+          <text x="25" y="79" >Agent</text>
+          <path d="M150 74H520" class="guide"/>
+          <path d="M198 35 V74" class="guide"/>
+          <path d="M198 74H420" class="ink"/>
+          <circle cx="198" cy="74" r="5" fill="currentColor"/>
+          <circle cx="420" cy="74" r="3.5" fill="#969691" stroke="none"/>
+          <text x="42" y="118" >Inspect</text>
+          <path d="M150 113H520" class="guide"/>
+          <path d="M226 74 V113" class="guide"/>
+          <path d="M226 113H270" class="ink"/>
+          <circle cx="226" cy="113" r="5" fill="currentColor"/>
+          <circle cx="270" cy="113" r="3.5" fill="#969691" stroke="none"/>
+          <text x="42" y="157" >Tool call</text>
+          <path d="M150 152H520" class="guide"/>
+          <path d="M282 74 V152" class="guide"/>
+          <path d="M282 152H332" class="ink"/>
+          <circle cx="282" cy="152" r="5" fill="currentColor"/>
+          <circle cx="332" cy="152" r="3.5" fill="#969691" stroke="none"/>
+          <text x="42" y="196" >Approval</text>
+          <path d="M150 191H520" class="guide"/>
+          <path d="M369 74 V191" class="guide"/>
+          <path class="approval" d="M369 182l9 9-9 9-9-9Z" fill="var(--paper)" stroke-width="2"/>
+          <text x="25" y="235" >Judge</text>
+          <path d="M150 230H520" class="guide"/>
+          <path d="M447 35 V230" class="guide"/>
+          <path d="M447 230H490" class="ink"/>
+          <circle cx="447" cy="230" r="5" fill="currentColor"/>
+          <circle cx="490" cy="230" r="3.5" fill="#969691" stroke="none"/>
+          <text x="10" y="280" >Proposed run / human approval</text>
+        </svg>
+        <div>
+          <strong class="lead">Can we reproduce an agent run?</strong>
+          <p>I’m designing a platform for spreadsheet agents that records which instructions, tools and dataset went into each evaluation.</p>
+          <p>The proposed workflow lets a reviewer inspect cell changes before publication. An independent judge scores the output, and a shared run ID connects the verdict to the execution trace.</p>
+          <p class="stack">Pydantic AI / Arize Phoenix / OpenTelemetry</p>
+          <a href="https://github.com/alext1an/iagent">View architecture <span class="arrow" aria-hidden="true"></span></a> · In development
+        </div>
+      </article>
+    </details>
+    <details>
+      <summary><em>03</em><strong>RFhands</strong><span>Wireless hand pose estimation</span></summary>
+      <article>
+        <svg data-diagram="hand" viewBox="0 0 540 300" role="img" aria-label="Radio signals and a reconstructed hand with twenty-one connected keypoints." fill="none" stroke="currentColor" xmlns="http://www.w3.org/2000/svg">
+          <text x="10" y="282" >RF signal</text>
+          <text x="298" y="282" >3D reconstruction</text>
+          <path d="M16 103 q28 40 0 80" stroke-linecap="round" stroke-dasharray=".1 8" stroke-width="3.5" class="wave ink"/>
+          <path d="M35 95 q35 48 0 96" stroke-linecap="round" stroke-dasharray=".1 8" stroke-width="3.5" class="wave faint"/>
+          <path d="M54 87 q42 56 0 112" stroke-linecap="round" stroke-dasharray=".1 8" stroke-width="3.5" class="wave faint"/>
+          <path d="M73 79 q49 64 0 128" stroke-linecap="round" stroke-dasharray=".1 8" stroke-width="3.5" class="wave faint"/>
+          <path d="M92 71 q56 72 0 144" stroke-linecap="round" stroke-dasharray=".1 8" stroke-width="3.5" class="wave faint"/>
+          <path d="M111 63 q63 80 0 160" stroke-linecap="round" stroke-dasharray=".1 8" stroke-width="3.5" class="wave faint"/>
+          <path d="M130 55 q70 88 0 176" stroke-linecap="round" stroke-dasharray=".1 8" stroke-width="3.5" class="wave faint"/>
+          <path d="M298 207L331 114 342 244 373 121 298 207M289 134L411 145 331 114" class="guide"/>
+          <path d="M298 207L289 134 331 114 373 121 411 145" class="ink"/>
+          <path d="M342,244 298,207 265,178 236,154 211,135" class="ink"/>
+          <path d="M342,244 289,134 270,88 259,57 252,32" class="ink"/>
+          <path d="M342,244 331,114 328,66 326,36 324,10" class="ink"/>
+          <path d="M342,244 373,121 384,77 390,51 395,28" class="ink"/>
+          <path d="M342,244 411,145 433,113 447,94 459,78" class="ink"/>
+          <circle cx="342" cy="244" r="4.3" fill="currentColor"/>
+          <circle cx="298" cy="207" r="4.3" fill="currentColor"/>
+          <circle cx="265" cy="178" r="4.3" fill="currentColor"/>
+          <circle cx="236" cy="154" r="4.3" fill="currentColor"/>
+          <circle cx="211" cy="135" r="4.3" fill="currentColor"/>
+          <circle cx="289" cy="134" r="4.3" fill="currentColor"/>
+          <circle cx="270" cy="88" r="4.3" fill="currentColor"/>
+          <circle cx="259" cy="57" r="4.3" fill="currentColor"/>
+          <circle cx="252" cy="32" r="4.3" fill="currentColor"/>
+          <circle cx="331" cy="114" r="4.3" fill="currentColor"/>
+          <circle cx="328" cy="66" r="4.3" fill="currentColor"/>
+          <circle cx="326" cy="36" r="4.3" fill="currentColor"/>
+          <circle cx="324" cy="10" r="4.3" fill="currentColor"/>
+          <circle cx="373" cy="121" r="4.3" fill="currentColor"/>
+          <circle cx="384" cy="77" r="4.3" fill="currentColor"/>
+          <circle cx="390" cy="51" r="4.3" fill="currentColor"/>
+          <circle cx="395" cy="28" r="4.3" fill="currentColor"/>
+          <circle cx="411" cy="145" r="4.3" fill="currentColor"/>
+          <circle cx="433" cy="113" r="4.3" fill="currentColor"/>
+          <circle cx="447" cy="94" r="4.3" fill="currentColor"/>
+          <circle cx="459" cy="78" r="4.3" fill="currentColor"/>
+        </svg>
+        <div>
+          <strong class="metric">95.24%</strong>
+          Correct keypoints at a 0.3 threshold
+          <p>RFhands reconstructs a 3D hand pose from radio signals. An antenna array captures the signal, an encoder extracts spatial features, and a decoder estimates joint positions.</p>
+          <p>On the reported PCK@0.3 benchmark, RFHANDS-l scored 95.24% and the mmpose baseline scored 71.99%.</p>
+          <p class="stack">PyTorch / RF sensing / 3D regression</p>
+          <a href="https://github.com/alext1an/RFhands">View research <span class="arrow" aria-hidden="true"></span></a>
+        </div>
+      </article>
+    </details>
+    <details>
+      <summary><em>04</em><strong>Compliance Probing</strong><span>LLM interpretability</span></summary>
+      <article>
+        <svg data-diagram="probe" viewBox="0 0 540 300" role="img" aria-label="A linear probe reads a selected layer of the model before it generates code. Layer selection is illustrative." fill="none" stroke="currentColor" xmlns="http://www.w3.org/2000/svg">
+          <text x="12" y="30" >Residual stream</text>
+          <text x="10" y="280" >32 layers / 2560 dimensions</text>
+          <path class="layer" d="M14.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.10"/>
+          <path class="layer" d="M23.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.11"/>
+          <path class="layer" d="M32.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.12"/>
+          <path class="layer" d="M41.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.13"/>
+          <path class="layer" d="M50.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.14"/>
+          <path class="layer" d="M59.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.15"/>
+          <path class="layer" d="M68.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.15"/>
+          <path class="layer" d="M77.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.16"/>
+          <path class="layer" d="M86.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.17"/>
+          <path class="layer" d="M95.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.18"/>
+          <path class="layer" d="M104.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.19"/>
+          <path class="layer" d="M113.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.20"/>
+          <path class="layer" d="M122.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.21"/>
+          <path class="layer" d="M131.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.22"/>
+          <path class="layer" d="M140.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.23"/>
+          <path class="layer" d="M149.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.23"/>
+          <path class="layer" d="M158.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.24"/>
+          <path class="layer" d="M167.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.25"/>
+          <path class="layer" d="M176.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.26"/>
+          <path class="layer" d="M185.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.27"/>
+          <path class="layer" d="M194.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.28"/>
+          <path class="layer" d="M203.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="1"/>
+          <path class="layer" d="M212.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.30"/>
+          <path class="layer" d="M221.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.31"/>
+          <path class="layer" d="M230.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.32"/>
+          <path class="layer" d="M239.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.32"/>
+          <path class="layer" d="M248.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.33"/>
+          <path class="layer" d="M257.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.34"/>
+          <path class="layer" d="M266.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.35"/>
+          <path class="layer" d="M275.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.36"/>
+          <path class="layer" d="M284.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.37"/>
+          <path class="layer" d="M293.5 64v151" stroke-dasharray=".1 7.45" stroke-linecap="round" stroke-width="4.6" opacity="0.38"/>
+          <path d="M206 70L418 138" class="faint"/>
+          <path d="M206 87L418 138" class="faint"/>
+          <path d="M206 104L418 138" class="faint"/>
+          <path d="M206 121L418 138" class="faint"/>
+          <path d="M206 138L418 138" class="ink"/>
+          <path d="M206 155L418 138" class="faint"/>
+          <path d="M206 172L418 138" class="faint"/>
+          <path d="M206 189L418 138" class="faint"/>
+          <path d="M206 206L418 138" class="faint"/>
+          <circle cx="418" cy="138" r="6" fill="currentColor"/>
+          <text x="355" y="182" >Linear probe</text>
+          <path d="M425 138H520m-9-6 9 6-9 6" class="output ink"/>
+        </svg>
+        <div>
+          <strong class="lead">Can we predict a rule violation before the first token?</strong>
+          <p>I tested linear probes across 32 layers of Qwen3.5-4B using 400 spreadsheet agent runs and 10 rules.</p>
+          <p>Prompt length and keywords explained most of the apparent signal. Only formula evaluation retained a small advantage, too weak for practical monitoring.</p>
+          <p class="stack">Testing the Linear Representation Hypothesis for Rule Compliance in an LLM Spreadsheet Agent</p>
+        </div>
+      </article>
+    </details>
+    <details class="more">
+      <summary>More projects (02)</summary>
+      <a href="https://github.com/alext1an/Handler">Handler <span>Gesture-based driving controls with MediaPipe and OpenCV</span> <span class="arrow" aria-hidden="true"></span></a>
+      <a href="https://github.com/alext1an/SeeDataStructure">SeeDataStructure <span>Visual C/C++ debugging with Qt and GDB</span> <span class="arrow" aria-hidden="true"></span></a>
+    </details>
+  </section>
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="job">
+      <div class="date">Mar — May 2025</div>
+      <div>
+        <h3>MetaGPT</h3>
+        AI Product Manager Intern
+        <div class="caption">MGX (now Atoms) · DP Technology</div>
+        <p>I scored AI-generated websites and reviewed agent conversations alongside the code to find where agents misread templates or took over each other’s roles.</p>
+        <p>I designed 30+ prompts adopted for product demos and compared competing AI coding tools.</p>
+      </div>
+      <div class="result"><strong class="metric">100+</strong>Agent sessions analyzed</div>
+    </div>
+    <div class="job">
+      <div class="date">Sep 2024 — Mar 2025</div>
+      <div>
+        <h3>Thunderbit</h3>
+        Product Manager
+        <div class="caption">Beijing, China</div>
+        <p>I analyzed product workflows and SEO strategies across eight competitors to guide positioning and feature decisions. I also led launch content across multiple platforms and produced product demos.</p>
+      </div>
+      <div class="result"><strong class="metric">80K+</strong>Product demo views</div>
+    </div>
+    <div class="job">
+      <div class="date">Mar — Jun 2024</div>
+      <div>
+        <h3>FydeOS</h3>
+        On-device LLM Intern
+        <div class="caption">Development Group · Fyde Innovations</div>
+        <p>I deployed a language model on the Fydetab Duo, from selecting the model and converting weights to integrating RKLLM on the NPU. I published the weights on Hugging Face.</p>
+        <p>I built a FastAPI backend that streams tokens and cut cold-start latency by raising CPU frequency after model loading. The backend shipped in the FydeOS preview branch.</p>
+      </div>
+      <div class="result"><strong class="metric">55%</strong>Lower cold-start latency</div>
+    </div>
+  </section>
+  <section id="about" class="about">
+    <div>
+      <h2>About</h2>
+      <figure class="location">
+        <canvas class="globe" width="900" height="900" aria-hidden="true"></canvas>
+        <svg viewBox="0 0 520 300" role="img" aria-label="Based in Toronto, Canada" fill="none" stroke="currentColor">
+          <path class="leader" d="M183 104L250 65H300L327 114H495"/>
+          <g transform="translate(183 104)">
+            <circle class="pin" r="13" fill="var(--paper)" stroke="none"/>
+            <path d="M0 -14 Q1 -1 13 0 Q1 1 0 14 Q-1 1 -13 0 Q-1 -1 0 -14" fill="currentColor"/>
+          </g>
+          <text class="place" x="328" y="98">Toronto, CA</text>
+          <text class="local-time" id="toronto-time" x="328" y="146"></text>
+        </svg>
+      </figure>
+    </div>
+    <div class="biography">
+      <p class="bio">I’ve worked on both sides of AI products. At FydeOS I got a model running on a tablet. At MetaGPT I traced why agents built the wrong thing. Today I’m interested in how to measure those failures and make them easier to reproduce.</p>
+      <p>MEng, Electrical &amp; Computer Engineering<br>University of Waterloo · 2026</p>
+      <p>BEng, Artificial Intelligence<br>Beijing University of Posts and Telecommunications · 2024</p>
+      <em>Python / C++ / SQL / PyTorch / FastAPI / Docker</em>
+    </div>
+  </section>
+</main>
+<footer>
+  <div>
+    <div class="contact">Let’s <i>talk.</i></div>
+    <a class="email" href="mailto:c32tian@uwaterloo.ca">c32tian@uwaterloo.ca <span class="arrow" aria-hidden="true"></span></a>
+  </div>
+  <div class="links">
+    <a href="https://www.linkedin.com/in/chenghao-tian-7a4b79327/">LinkedIn <span class="arrow" aria-hidden="true"></span></a>
+    <a href="https://github.com/alext1an">GitHub <span class="arrow" aria-hidden="true"></span></a>
+    <a href="public/resume.pdf">Resume <span class="arrow" aria-hidden="true"></span></a>
+    <a href="#top">Back to top <span class="arrow" aria-hidden="true"></span></a>
+  </div>
+</footer>
+<script src="public/land.js"></script>
+<script src="public/motion.js"></script>
+</body>
+</html>

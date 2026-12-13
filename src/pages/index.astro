@@ -1,0 +1,15 @@
+---
+import {readFileSync} from 'node:fs';
+import '../theme.css';
+let source: string = readFileSync('index.html','utf8').replaceAll('public/','');
+if (import.meta.env.DEV) {
+  // Vite injects scripts and opens a WebSocket for live reload.
+  source = source.replace(/<meta http-equiv="Content-Security-Policy"[^>]*>/, '');
+}
+const part = (tag:string) => source.split('<'+tag+'>')[1].split('</'+tag+'>')[0];
+---
+<!doctype html>
+<html lang="en">
+<head><Fragment set:html={part('head')} /></head>
+<body class="antialiased selection:bg-neutral-500 selection:text-white" set:html={part('body')} />
+</html>
